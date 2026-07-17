@@ -1,4 +1,4 @@
-พวกเราได้ครอบครองรถ Foodtruck ที่ขายอาหารดังนี้:
+**พวกเราได้ครอบครองรถ Foodtruck ที่ขายอาหารดังนี้:**
 
 🍰 [หมวดขนมหวาน]
 Super Authentic CacaoCocoaChoco Ice Cream Bowl
